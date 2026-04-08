@@ -9,7 +9,7 @@ A collection of database designs based on real-world problems.
 ### [Instagram Thrift Creator Store](./001-thrift-store-er-model/)
 
 <p align="center">
-  <a href="./001-thrift-store-er-model/">
+  <a href="./001-thrift-store-er-model/thrift-store-er-model.png">
     <img src="./001-thrift-store-er-model/thrift-store-er-model.png"
     alt="thrift-store-er-model"
     />
@@ -26,13 +26,29 @@ A collection of database designs based on real-world problems.
 ### [Fitness Influencer Coaching Platform](./002-fitness-coaching-er-model/)
 
 <p align="center">
-  <a href="./002-fitness-coaching-er-model/">
-    <img src="./002-fitness-coaching-er-model/fitness-coaching-er-model.png" alt="fitness-coaching-er-model" />
+  <a href="./002-fitness-coaching-er-model/fitness-coaching-er-model.png">
+    <img src="./002-fitness-coaching-er-model/fitness-coaching-er-model.png"
+    alt="fitness-coaching-er-model" />
   </a>
 </p>
 
 <p align="center">
   <em> An online coaching system for trainers and clients. </em>
+</p>
+
+---
+
+### [Clinic Appointment and Diagnostics Platform](./003-clinic-workflow-er-model/)
+
+<p align="center">
+  <a href="./003-clinic-workflow-er-model/clinic-workflow-er-model.png">
+    <img src="./003-clinic-workflow-er-model/clinic-workflow-er-model.png"
+    alt="clinic-workflow-er-model" />
+  </a>
+</p>
+
+<p align="center">
+  <em> A clinic system for handling appointments, consultations, diagnostics and reports. </em>
 </p>
 
 ---
