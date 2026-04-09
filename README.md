@@ -53,6 +53,17 @@ A collection of database designs based on real-world problems.
 
 ---
 
+### [Comic-Con Parking System](./004-event-parking-er-model/)
+
+<p align="center">
+  <a href="./004-event-parking-er-model/event-parking-er-model.png">
+    <img src="./004-event-parking-er-model/event-parking-er-model.png"
+    alt="event-parking-er-model" />
+  </a>
+</p>
+
+---
+
 I try to keep things simple, practical, scalable.
 
 no over-engineering.
