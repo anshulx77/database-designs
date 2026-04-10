@@ -64,6 +64,17 @@ A collection of database designs based on real-world problems.
 
 ---
 
+### [Smart Elevator Control](./005-elevator-control-er-model/)
+
+<p align="center">
+  <a href="./005-elevator-control-er-model/elevator-control-er-model.png">
+    <img src="./005-elevator-control-er-model/elevator-control-er-model.png"
+    alt="elevator-control-er-model" />
+  </a>
+</p>
+
+---
+
 I try to keep things simple, practical, scalable.
 
 no over-engineering.
